@@ -1,7 +1,7 @@
 [20261228]
 homework.py is a standalone python program with the following functions:
 1. connect a Postgres database named erb11.
-2. Import arbitrary raw data csv files for 3 database tables: listings_menu, contacts_contact and chefs_chef.
+2. Import arbitrary raw data csv files from the \input folder, for 3 database tables: listings_menu, contacts_contact and chefs_chef.
 3. Cleanup those raw data with invalid data such invalid email address, invalid phone number or empty fields.
 4. Insert those optimized raw data into the respective tables in the database.
 5. Export the 3 tables into csv files in the \output folder.
