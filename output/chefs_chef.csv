@@ -1,0 +1,30 @@
+﻿id,name,portrait,bio,phone,email,is_mvp,hire_date
+1,Kato San,photos/2026/11/23/chef-cooking-kitchen-while-wearing-professional-attire_23-2151208316.avif,"Culinary Institute-trained chef specializing in modern American cuisine.
+Certified chef with 10+ years of professional kitchen experience.
+Classically trained, seasonally inspired.
+Professional chef creating precision in every plate.
+Culinary school graduate turned private chef.
+Trained in French technique with a modern culinary approach.",12345678,Luigi@a.com,False,2026-11-23 22:25:49.013598+08:00
+2,Danielle,photos/2026/11/26/images.jpeg,15 years Italian cooking expert,34456789,comestaiorgi@gmail.com,True,2026-11-23 22:28:38.167734+08:00
+3,Maria,photos/2026/11/23/istockphoto-1394055240-612x612.jpg,Pizza expert,87655678,Maria@a.com,False,2026-11-23 22:29:15.877997+08:00
+4,Tom Tan,photos/2026/11/26/vietchef.jpeg,50+ years Pho cooking,6532562463,tom.tan@gmail.com,False,2026-11-24 11:42:27.269058+08:00
+105,Gordon Ramsay,gordon.jpg,Michelin-starred chef.,+85291234567,gordon@kitchen.com,True,2010-05-01 08:00:00+08:00
+106,Massimo Bottura,massimo.jpg,Italian maestro.,390591234567,massimo@osteria.com,True,2005-03-15 08:00:00+08:00
+107,Thomas Keller,keller.jpg,French Laundry founder.,12125550199,tk@frenchlaundry.com,True,2000-01-20 08:00:00+08:00
+108,Heston Blumenthal,heston.jpg,Molecular gastronomy.,+441344123456,heston@fatduck.com,True,1995-08-10 08:00:00+08:00
+109,Alice Waters,alice.jpg,Chez Panisse founder.,15105550188,alice@chezpanisse.com,True,1971-08-28 09:00:00+09:00
+110,Ferran Adria,ferran.jpg,El Bulli legend.,34972123456,ferran@elbulli.com,True,1984-01-01 08:00:00+08:00
+111,Nobu Matsuhisa,nobu.jpg,Japanese fusion pioneer.,13105550177,nobu@noburestaurants.com,False,1987-06-12 08:00:00+08:00
+112,Wolfgang Puck,wolfgang.jpg,Spago founder.,13105550166,wolf@puck.com,False,1982-03-01 08:00:00+08:00
+113,Daniel Boulud,daniel.jpg,Daniel NYC.,12125550155,daniel@danielnyc.com,True,1993-05-19 08:00:00+08:00
+114,Dominique Crenn,crenn.jpg,Atelier Crenn.,14155550144,crenn@ateliercrenn.com,True,2011-11-11 08:00:00+08:00
+115,Jose Andres,andres.jpg,ThinkFoodGroup.,12025550133,jose@thinkfood.com,True,1993-07-07 08:00:00+08:00
+116,Yotam Ottolenghi,yotam.jpg,London restaurateur.,442071234567,yotam@ottolenghi.com,True,2002-04-22 08:00:00+08:00
+117,Rene Redzepi,rene.jpg,Noma founder.,4532123456,rene@noma.dk,True,2003-11-01 08:00:00+08:00
+118,David Chang,david.jpg,Momofuku.,12125550122,david@momofuku.com,True,2004-08-18 08:00:00+08:00
+119,Anne-Sophie Pic,pic.jpg,Maison Pic.,33475123456,pic@maisonpic.com,False,1997-03-09 08:00:00+08:00
+120,Clare Smyth,clare.jpg,Core by Clare Smyth.,442071111111,clare@core.com,False,2002-02-02 08:00:00+08:00
+121,Paul Bocuse,bocuse.jpg,French legend.,33472123456,paul@bocuse.fr,True,1959-01-01 08:00:00+08:00
+122,Joel Robuchon,joel.jpg,Atelier de Joel.,33144123456,joel@robuchon.com,True,1976-06-15 09:00:00+09:00
+123,Marcus Wareing,marcus.jpg,Marcus.,442071222222,marcus@wareing.com,True,1987-09-01 08:00:00+08:00
+124,Atul Kochhar,atul.jpg,Benares.,442071333333,atul@benares.com,True,1994-05-10 08:00:00+08:00
